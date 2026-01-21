@@ -17,7 +17,8 @@
             <li><a href="#">Inicio</a></li>
             <li><a href="#productos">Productos</a></li>
             <li><a href="#contacto">Contacto</a></li>
-            <li><a href="#">Carrito</a></li>
+            <li><a href="#" id="verCarrito"> Carrito (<span id="cart-count">0</span>)</a></li>
+
         </ul>
     </nav>
 </header>
@@ -32,39 +33,74 @@
 
     <div class="grid">
 
-        <div class="card">
-            <img src="img/CafeAmericano.jpg">
-            <div class="card-body">
-                <h3>Café Americano</h3>
-                <p class="price">$45.00</p>
-                <a href="#" class="btn">Agregar al carrito</a>
+            <div class="card">
+                <img src="img/CafeAmericano.jpg">
+                <div class="card-body">
+                    <h3>Café Americano</h3>
+                    <p class="price">$45.00</p>
+
+                <button 
+                    class="btn add-to-cart"
+                    data-name="Café Americano"
+                    data-price="45"
+                    data-image="img/CafeAmericano.jpg"
+                >
+                    Agregar al carrito
+                </button>
             </div>
         </div>
+
 
         <div class="card">
             <img src="img/CapuchinoRegular.jpg">
             <div class="card-body">
                 <h3>Capuchino Regular</h3>
                 <p class="price">$55.00</p>
-                <a href="#" class="btn">Agregar al carrito</a>
+
+                <button 
+                    class="btn add-to-cart"
+                    data-name="Capuchino Regular"
+                    data-price="55"
+                    data-image="img/CapuchinoRegular.jpg"
+                >
+                    Agregar al carrito
+                </button>
             </div>
         </div>
+
 
         <div class="card">
             <img src="img/ChaiRocas.jpg">
             <div class="card-body">
                 <h3>Chai en las rocas</h3>
                 <p class="price">$60.00</p>
-                <a href="#" class="btn">Agregar al carrito</a>
+
+                <button 
+                    class="btn add-to-cart"
+                    data-name="Chai en las rocas"
+                    data-price="60"
+                    data-image="img/ChaiRocas.jpg"
+                >
+                    Agregar al carrito
+                </button>
             </div>
         </div>
+
 
         <div class="card">
             <img src="img/Brownie.jpg">
             <div class="card-body">
                 <h3>Brownie</h3>
                 <p class="price">$30.00</p>
-                <a href="#" class="btn">Agregar al carrito</a>
+
+                <button 
+                    class="btn add-to-cart"
+                    data-name="Brownie"
+                    data-price="30"
+                    data-image="img/Brownie.jpg"
+                >
+                    Agregar al carrito
+                </button>
             </div>
         </div>
 
@@ -84,6 +120,19 @@
 <footer>
     <p>© 2026 CoffeeSmart - Todos los derechos reservados</p>
 </footer>
+
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <h2>🛒 Tu carrito</h2>
+            <div id="cart-items"></div>
+            <h3>Total: $<span id="cart-total">0</span></h3>
+            <button class="btn" id="clearCart">Vaciar carrito</button>
+            <button class="btn" id="closeCart">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="js/cart.js"></script>
+
 
 </body>
 </html>

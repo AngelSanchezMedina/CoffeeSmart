@@ -55,7 +55,7 @@ nav ul li a:hover {
 ========================= */
 .hero {
     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
-                url("https://images.unsplash.com/photo-1509042239860-f550ce710b93") center/cover no-repeat;
+                url("/img/hero.jpg") center / cover no-repeat;
     color: white;
     text-align: center;
     padding: 5rem 2rem;
@@ -182,3 +182,29 @@ footer {
         font-size: 1.8rem;
     }
 }
+
+.cart-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.cart-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+
